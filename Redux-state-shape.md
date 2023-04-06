@@ -1,5 +1,5 @@
 Redux state shape.
-
+```
 `store = {
   session: {},
   spots: {
@@ -71,3 +71,4 @@ Redux state shape.
     },
   },
 };`
+```
